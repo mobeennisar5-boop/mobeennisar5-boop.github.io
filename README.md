@@ -10,6 +10,8 @@ My portfolio website. One HTML page, no build step and no libraries.
 - `Mobeen-Nisar-CV.pdf` is my CV
 - `fbr-demo.mp4` is the demo of my FBR Invoice Fixer
 - `ride.mp4` and the `nature-` and `moon-` pictures are from my own trips and evenings
+- `404.html` shows when a link is wrong
+- `robots.txt` and `sitemap.xml` help search engines
 - `preview.jpg` is the picture that shows when the link is shared
 
 To see it on your computer, open `index.html` in a browser.
