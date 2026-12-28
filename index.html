@@ -188,7 +188,7 @@ figcaption { margin-top: 8px; font-size: 16px; color: #B4CBD8; }
 </section>
 
 <section class="band white" id="about"><div class="in me">
-  <div class="face"><img src="me.webp" width="720" height="720" alt="Mobeen Nisar, smiling"></div>
+  <div class="face"><img src="nature-sun.webp" width="750" height="750" alt="The sun above a wide valley with a river winding through it"></div>
   <div>
     <h2>Hi, I'm Mobeen</h2>
     <p class="big">I'm a BS IT graduate from Kotli in Azad Kashmir. I make AI agents, document assistants and MCP tools in Python.</p>
@@ -288,7 +288,7 @@ figcaption { margin-top: 8px; font-size: 16px; color: #B4CBD8; }
 
 <section class="band sunset" id="travel"><div class="in">
   <h2>I like to explore</h2>
-  <p class="big">I love to travel and see new places. Snow in the hills, the old streets of Lahore, or just a road at sunset.</p>
+  <p class="big">I love to travel and see new places. Snow in the hills, a road through the pines, or just a road at sunset.</p>
   <svg class="road" id="road" viewBox="0 0 1120 170" preserveAspectRatio="none" aria-hidden="true">
     <path class="tar" d="M-900 120 C-500 120 -160 150 0 130 S230 40 400 78 S660 170 800 110 S1000 50 1120 74 S1700 100 2100 90"/>
     <path class="line" id="line" d="M-900 120 C-500 120 -160 150 0 130 S230 40 400 78 S660 170 800 110 S1000 50 1120 74 S1700 100 2100 90"/>
@@ -304,10 +304,10 @@ figcaption { margin-top: 8px; font-size: 16px; color: #B4CBD8; }
   </svg>
   <div class="trip" id="trip">
     <figure class="ride"><video id="ride" muted loop playsinline preload="none" poster="ride.webp" width="480" height="854" aria-label="A motorbike on a hill road at sunset, 6 seconds, no sound"><source src="ride.mp4" type="video/mp4"></video><button class="stop" id="stop" type="button">Play</button><figcaption>The road at sunset, January 2026</figcaption></figure>
-    <figure class="photo"><img src="travel-wall.webp" width="1000" height="1254" loading="lazy" alt="Mobeen sitting on a stone wall, high above a wide valley"><figcaption>High above the valley</figcaption></figure>
-    <figure class="photo"><img src="travel-snow.webp" width="1000" height="1254" loading="lazy" alt="Mobeen standing on a snowy hill under a deep blue sky"><figcaption>Snow all around</figcaption></figure>
-    <figure class="photo"><img src="travel-bike.webp" width="1000" height="1254" loading="lazy" alt="Mobeen beside a black motorbike with snow on the hill behind"><figcaption>A stop on the way</figcaption></figure>
-    <figure class="photo"><img src="travel-lahore.webp" width="972" height="1218" loading="lazy" alt="Mobeen in an old Lahore street with a minaret and green rickshaws"><figcaption>Lahore, April 2026</figcaption></figure>
+    <figure class="photo"><img src="nature-valley.webp" width="1000" height="1250" loading="lazy" alt="Brown rocky mountains with a little snow, above a wide misty valley"><figcaption>High above the valley</figcaption></figure>
+    <figure class="photo"><img src="nature-pines.webp" width="1000" height="1250" loading="lazy" alt="An empty hill road beside tall pine trees, with snow at the edges"><figcaption>A road through the pines</figcaption></figure>
+    <figure class="photo"><img src="nature-cloud.webp" width="1000" height="1250" loading="lazy" alt="A tall white cloud in a deep blue sky, between green branches"><figcaption>A white cloud between the trees</figcaption></figure>
+    <figure class="photo"><img src="nature-storm.webp" width="1000" height="1250" loading="lazy" alt="Heavy grey clouds above a dark green forest"><figcaption>Dark clouds over the forest</figcaption></figure>
   </div>
 </div></section>
 
@@ -617,7 +617,7 @@ document.querySelectorAll(".art").forEach((art) => {
   art.parentElement.addEventListener("pointerenter", play);
 });
 
-// The yellow moon slides out from behind my photo, and the trip photos spread out from one pile
+// The yellow moon slides out from behind the round photo, and the trip photos spread out from one pile
 if (!calm.matches) {
   const face = document.querySelector(".face"), trip = document.getElementById("trip");
   const photos = [...trip.querySelectorAll(".photo")];

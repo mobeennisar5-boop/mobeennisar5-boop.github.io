@@ -9,7 +9,7 @@ My portfolio website. One HTML page, no build step and no libraries.
 - The moon phase is worked out from today's date.
 - `Mobeen-Nisar-CV.pdf` is my CV
 - `fbr-demo.mp4` is the demo of my FBR Invoice Fixer
-- `ride.mp4` and the `travel-` and `moon-` pictures are my own
+- `ride.mp4` and the `nature-` and `moon-` pictures are from my own trips and evenings
 - `preview.jpg` is the picture that shows when the link is shared
 
 To see it on your computer, open `index.html` in a browser.
